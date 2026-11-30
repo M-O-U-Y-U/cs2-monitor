@@ -300,11 +300,15 @@
       {
         "time": "昨日收盘",
         "price": 0.7
+      },
+      {
+        "time": "20:00",
+        "price": 0.63
       }
     ],
     "csqaq_id": 22167,
     "start_price": 0.7,
-    "last_price": 0.7,
+    "last_price": 0.63,
     "historical_high": 0.99,
     "daily_alert_high": 0.74
   },
@@ -342,11 +346,15 @@
       {
         "time": "昨日收盘",
         "price": 2.91
+      },
+      {
+        "time": "20:00",
+        "price": 2.8
       }
     ],
     "csqaq_id": 8530,
     "start_price": 2.91,
-    "last_price": 2.91,
+    "last_price": 2.8,
     "historical_high": 4.37,
     "daily_alert_high": 3.07
   },
@@ -374,11 +382,15 @@
       {
         "time": "昨日收盘",
         "price": 2.32
+      },
+      {
+        "time": "20:00",
+        "price": 2.27
       }
     ],
     "csqaq_id": 18120,
     "start_price": 2.32,
-    "last_price": 2.32,
+    "last_price": 2.27,
     "historical_high": 3.49,
     "daily_alert_high": 2.35
   },
@@ -421,11 +433,15 @@
       {
         "time": "昨日收盘",
         "price": 1.32
+      },
+      {
+        "time": "20:00",
+        "price": 1.31
       }
     ],
     "csqaq_id": 21900,
     "start_price": 1.32,
-    "last_price": 1.32,
+    "last_price": 1.31,
     "historical_high": 2.49,
     "daily_alert_high": 1.32
   },
@@ -437,11 +453,15 @@
       {
         "time": "昨日收盘",
         "price": 1.99
+      },
+      {
+        "time": "20:00",
+        "price": 1.72
       }
     ],
     "csqaq_id": 21512,
     "start_price": 1.99,
-    "last_price": 1.99,
+    "last_price": 1.72,
     "historical_high": 3.23,
     "daily_alert_high": 1.99
   },
@@ -527,11 +547,15 @@
       {
         "time": "昨日收盘",
         "price": 0.55
+      },
+      {
+        "time": "20:00",
+        "price": 0.54
       }
     ],
     "csqaq_id": 14742,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.54,
     "historical_high": 0.93,
     "daily_alert_high": 0.59
   },
@@ -540,11 +564,15 @@
       {
         "time": "昨日收盘",
         "price": 0.59
+      },
+      {
+        "time": "20:00",
+        "price": 0.6
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.59,
-    "last_price": 0.59,
+    "last_price": 0.6,
     "historical_high": 0.88,
     "daily_alert_high": 0.64
   },
@@ -578,11 +606,15 @@
       {
         "time": "昨日收盘",
         "price": 26.45
+      },
+      {
+        "time": "20:00",
+        "price": 26.83
       }
     ],
     "csqaq_id": 20826,
     "start_price": 26.45,
-    "last_price": 26.45,
+    "last_price": 26.83,
     "historical_high": 62.34,
     "daily_alert_high": 29.97
   },
@@ -591,11 +623,15 @@
       {
         "time": "昨日收盘",
         "price": 2.23
+      },
+      {
+        "time": "20:00",
+        "price": 2.16
       }
     ],
     "csqaq_id": 3873,
     "start_price": 2.23,
-    "last_price": 2.23,
+    "last_price": 2.16,
     "historical_high": 3.04,
     "daily_alert_high": 2.23
   },
