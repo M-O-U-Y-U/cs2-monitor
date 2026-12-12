@@ -10,13 +10,17 @@
       {
         "time": "22:00",
         "price": 0.58
+      },
+      {
+        "time": "00:00",
+        "price": 0.59
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.58,
-    "last_price": 0.58,
+    "last_price": 0.59,
     "historical_high": 1.75,
-    "daily_alert_high": 0.58
+    "daily_alert_high": 0.59
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -450,13 +454,17 @@
       {
         "time": "22:00",
         "price": 0.87
+      },
+      {
+        "time": "00:00",
+        "price": 0.88
       }
     ],
     "csqaq_id": 16283,
     "start_price": 0.87,
-    "last_price": 0.87,
+    "last_price": 0.88,
     "historical_high": 2.89,
-    "daily_alert_high": 0.87
+    "daily_alert_high": 0.88
   },
   "Souvenir Charm | Austin 2025 Highlight | Techno4K Almost The Hero": {
     "history": [
@@ -677,13 +685,17 @@
       {
         "time": "22:00",
         "price": 1.0
+      },
+      {
+        "time": "00:00",
+        "price": 1.09
       }
     ],
     "csqaq_id": 21609,
     "start_price": 1.0,
-    "last_price": 1.0,
+    "last_price": 1.09,
     "historical_high": 1.99,
-    "daily_alert_high": 1.0
+    "daily_alert_high": 1.09
   },
   "M249 | Sleet (Minimal Wear)": {
     "history": []
@@ -696,11 +708,15 @@
       {
         "time": "22:00",
         "price": 5.25
+      },
+      {
+        "time": "00:00",
+        "price": 5.26
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.25,
-    "last_price": 5.25,
+    "last_price": 5.26,
     "historical_high": 11.62,
     "daily_alert_high": 5.25
   },
@@ -712,11 +728,15 @@
       {
         "time": "22:00",
         "price": 1.4
+      },
+      {
+        "time": "00:00",
+        "price": 1.39
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.4,
-    "last_price": 1.4,
+    "last_price": 1.39,
     "historical_high": 2.26,
     "daily_alert_high": 1.4
   },
@@ -753,11 +773,15 @@
       {
         "time": "22:00",
         "price": 0.96
+      },
+      {
+        "time": "00:00",
+        "price": 0.9
       }
     ],
-    "csqaq_id": 25011,
+    "csqaq_id": null,
     "start_price": 0.96,
-    "last_price": 0.96,
+    "last_price": 0.9,
     "historical_high": 1.23,
     "daily_alert_high": 0.96
   },
