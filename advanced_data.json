@@ -14,13 +14,17 @@
       {
         "time": "00:00",
         "price": 0.59
+      },
+      {
+        "time": "10:00",
+        "price": 0.62
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.58,
-    "last_price": 0.59,
+    "last_price": 0.62,
     "historical_high": 1.75,
-    "daily_alert_high": 0.59
+    "daily_alert_high": 0.62
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -724,13 +728,17 @@
       {
         "time": "00:00",
         "price": 5.26
+      },
+      {
+        "time": "10:00",
+        "price": 5.49
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.25,
-    "last_price": 5.26,
+    "last_price": 5.49,
     "historical_high": 11.62,
-    "daily_alert_high": 5.25
+    "daily_alert_high": 5.49
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -791,7 +799,7 @@
         "price": 0.9
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 25011,
     "start_price": 0.96,
     "last_price": 0.9,
     "historical_high": 1.23,
