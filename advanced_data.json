@@ -556,11 +556,15 @@
       {
         "time": "08:00",
         "price": 0.55
+      },
+      {
+        "time": "20:00",
+        "price": 0.56
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.59,
-    "last_price": 0.55,
+    "last_price": 0.56,
     "historical_high": 0.88,
     "daily_alert_high": 0.59
   },
