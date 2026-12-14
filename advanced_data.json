@@ -531,13 +531,17 @@
       {
         "time": "08:00",
         "price": 0.55
+      },
+      {
+        "time": "20:00",
+        "price": 0.58
       }
     ],
     "csqaq_id": 14742,
     "start_price": 0.51,
-    "last_price": 0.55,
+    "last_price": 0.58,
     "historical_high": 0.93,
-    "daily_alert_high": 0.55
+    "daily_alert_high": 0.58
   },
   "StatTrak™ Negev | Ultralight (Field-Tested)": {
     "history": [
@@ -590,11 +594,15 @@
       {
         "time": "08:00",
         "price": 25.77
+      },
+      {
+        "time": "20:00",
+        "price": 23.94
       }
     ],
     "csqaq_id": 20826,
     "start_price": 25.39,
-    "last_price": 25.77,
+    "last_price": 23.94,
     "historical_high": 62.34,
     "daily_alert_high": 25.79
   },
