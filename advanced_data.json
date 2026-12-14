@@ -527,24 +527,32 @@
       {
         "time": "昨日收盘",
         "price": 0.51
+      },
+      {
+        "time": "08:00",
+        "price": 0.55
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 14742,
     "start_price": 0.51,
-    "last_price": 0.51,
+    "last_price": 0.55,
     "historical_high": 0.93,
-    "daily_alert_high": 0.51
+    "daily_alert_high": 0.55
   },
   "StatTrak™ Negev | Ultralight (Field-Tested)": {
     "history": [
       {
         "time": "昨日收盘",
         "price": 0.56
+      },
+      {
+        "time": "08:00",
+        "price": 0.58
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.56,
-    "last_price": 0.56,
+    "last_price": 0.58,
     "historical_high": 0.88,
     "daily_alert_high": 0.59
   },
@@ -578,11 +586,15 @@
       {
         "time": "昨日收盘",
         "price": 25.39
+      },
+      {
+        "time": "08:00",
+        "price": 25.77
       }
     ],
     "csqaq_id": 20826,
     "start_price": 25.39,
-    "last_price": 25.39,
+    "last_price": 25.77,
     "historical_high": 62.34,
     "daily_alert_high": 25.79
   },
