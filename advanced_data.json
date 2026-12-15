@@ -527,11 +527,15 @@
       {
         "time": "昨日收盘",
         "price": 0.58
+      },
+      {
+        "time": "08:00",
+        "price": 0.55
       }
     ],
-    "csqaq_id": 14742,
+    "csqaq_id": null,
     "start_price": 0.58,
-    "last_price": 0.58,
+    "last_price": 0.55,
     "historical_high": 0.93,
     "daily_alert_high": 0.58
   },
