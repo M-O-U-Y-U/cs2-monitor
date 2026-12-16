@@ -10,13 +10,17 @@
       {
         "time": "22:01",
         "price": 0.61
+      },
+      {
+        "time": "00:00",
+        "price": 0.65
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.61,
-    "last_price": 0.61,
+    "last_price": 0.65,
     "historical_high": 1.75,
-    "daily_alert_high": 0.61
+    "daily_alert_high": 0.65
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -625,7 +629,7 @@
         "price": 1.17
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 15503,
     "start_price": 1.17,
     "last_price": 1.17,
     "historical_high": 2.0,
@@ -661,11 +665,15 @@
       {
         "time": "22:01",
         "price": 1.06
+      },
+      {
+        "time": "00:00",
+        "price": 1.07
       }
     ],
     "csqaq_id": 21609,
     "start_price": 1.06,
-    "last_price": 1.06,
+    "last_price": 1.07,
     "historical_high": 1.99,
     "daily_alert_high": 1.06
   },
@@ -680,11 +688,15 @@
       {
         "time": "22:01",
         "price": 5.14
+      },
+      {
+        "time": "00:00",
+        "price": 5.1
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.14,
-    "last_price": 5.14,
+    "last_price": 5.1,
     "historical_high": 11.62,
     "daily_alert_high": 5.14
   },
@@ -696,11 +708,15 @@
       {
         "time": "22:01",
         "price": 1.39
+      },
+      {
+        "time": "00:00",
+        "price": 1.4
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.39,
-    "last_price": 1.39,
+    "last_price": 1.4,
     "historical_high": 2.26,
     "daily_alert_high": 1.39
   },
@@ -737,11 +753,15 @@
       {
         "time": "22:01",
         "price": 0.89
+      },
+      {
+        "time": "00:00",
+        "price": 0.82
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.89,
-    "last_price": 0.89,
+    "last_price": 0.82,
     "historical_high": 1.23,
     "daily_alert_high": 0.89
   },
