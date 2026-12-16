@@ -527,11 +527,15 @@
       {
         "time": "22:00",
         "price": 0.55
+      },
+      {
+        "time": "08:00",
+        "price": 0.51
       }
     ],
-    "csqaq_id": 14742,
+    "csqaq_id": null,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.51,
     "historical_high": 0.93,
     "daily_alert_high": 0.55
   },
@@ -540,13 +544,17 @@
       {
         "time": "22:00",
         "price": 0.55
+      },
+      {
+        "time": "08:00",
+        "price": 0.58
       }
     ],
-    "csqaq_id": 18780,
+    "csqaq_id": null,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.58,
     "historical_high": 0.88,
-    "daily_alert_high": 0.55
+    "daily_alert_high": 0.58
   },
   "Sticker | ZywOo | Budapest 2025": {
     "history": []
@@ -578,11 +586,15 @@
       {
         "time": "22:00",
         "price": 25.57
+      },
+      {
+        "time": "08:00",
+        "price": 25.01
       }
     ],
     "csqaq_id": 20826,
     "start_price": 25.57,
-    "last_price": 25.57,
+    "last_price": 25.01,
     "historical_high": 62.34,
     "daily_alert_high": 25.57
   },
@@ -591,13 +603,17 @@
       {
         "time": "22:00",
         "price": 1.92
+      },
+      {
+        "time": "08:00",
+        "price": 1.97
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.92,
-    "last_price": 1.92,
+    "last_price": 1.97,
     "historical_high": 3.04,
-    "daily_alert_high": 1.92
+    "daily_alert_high": 1.97
   },
   "Souvenir AUG | Snake Pit (Field-Tested)": {
     "history": [
