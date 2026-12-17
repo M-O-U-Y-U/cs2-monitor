@@ -14,13 +14,17 @@
       {
         "time": "00:00",
         "price": 0.65
+      },
+      {
+        "time": "10:00",
+        "price": 0.69
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.61,
-    "last_price": 0.65,
+    "last_price": 0.69,
     "historical_high": 1.75,
-    "daily_alert_high": 0.65
+    "daily_alert_high": 0.69
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -65,11 +69,15 @@
       {
         "time": "22:01",
         "price": 3.83
+      },
+      {
+        "time": "10:00",
+        "price": 3.81
       }
     ],
     "csqaq_id": 20769,
     "start_price": 3.83,
-    "last_price": 3.83,
+    "last_price": 3.81,
     "historical_high": 8.92,
     "daily_alert_high": 3.83
   },
@@ -161,11 +169,15 @@
       {
         "time": "22:01",
         "price": 2.99
+      },
+      {
+        "time": "10:00",
+        "price": 2.39
       }
     ],
     "csqaq_id": 17916,
     "start_price": 2.99,
-    "last_price": 2.99,
+    "last_price": 2.39,
     "historical_high": 4.66,
     "daily_alert_high": 2.99
   },
@@ -203,13 +215,17 @@
       {
         "time": "22:01",
         "price": 1.5
+      },
+      {
+        "time": "10:00",
+        "price": 1.54
       }
     ],
     "csqaq_id": 14710,
     "start_price": 1.5,
-    "last_price": 1.5,
+    "last_price": 1.54,
     "historical_high": 2.53,
-    "daily_alert_high": 1.5
+    "daily_alert_high": 1.54
   },
   "MP9 | Pine (Factory New)": {
     "history": [
@@ -258,11 +274,15 @@
       {
         "time": "22:01",
         "price": 3.5
+      },
+      {
+        "time": "10:00",
+        "price": 2.44
       }
     ],
     "csqaq_id": 13187,
     "start_price": 3.5,
-    "last_price": 3.5,
+    "last_price": 2.44,
     "historical_high": 7.14,
     "daily_alert_high": 3.5
   },
@@ -304,13 +324,17 @@
       {
         "time": "22:01",
         "price": 0.66
+      },
+      {
+        "time": "10:00",
+        "price": 0.67
       }
     ],
     "csqaq_id": 22167,
     "start_price": 0.66,
-    "last_price": 0.66,
+    "last_price": 0.67,
     "historical_high": 0.99,
-    "daily_alert_high": 0.66
+    "daily_alert_high": 0.67
   },
   "AWP | Arsenic Spill (Field-Tested)": {
     "history": [
@@ -346,11 +370,15 @@
       {
         "time": "22:01",
         "price": 2.68
+      },
+      {
+        "time": "10:00",
+        "price": 2.67
       }
     ],
     "csqaq_id": 8530,
     "start_price": 2.68,
-    "last_price": 2.68,
+    "last_price": 2.67,
     "historical_high": 4.37,
     "daily_alert_high": 2.68
   },
@@ -425,11 +453,15 @@
       {
         "time": "22:01",
         "price": 1.32
+      },
+      {
+        "time": "10:00",
+        "price": 1.21
       }
     ],
     "csqaq_id": 21900,
     "start_price": 1.32,
-    "last_price": 1.32,
+    "last_price": 1.21,
     "historical_high": 2.49,
     "daily_alert_high": 1.32
   },
@@ -454,13 +486,17 @@
       {
         "time": "22:01",
         "price": 1.03
+      },
+      {
+        "time": "10:00",
+        "price": 1.1
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.03,
-    "last_price": 1.03,
+    "last_price": 1.1,
     "historical_high": 2.89,
-    "daily_alert_high": 1.03
+    "daily_alert_high": 1.1
   },
   "Souvenir Charm | Austin 2025 Highlight | Techno4K Almost The Hero": {
     "history": [
@@ -535,11 +571,15 @@
       {
         "time": "08:00",
         "price": 0.57
+      },
+      {
+        "time": "10:00",
+        "price": 0.55
       }
     ],
     "csqaq_id": 14742,
     "start_price": 0.55,
-    "last_price": 0.57,
+    "last_price": 0.55,
     "historical_high": 0.93,
     "daily_alert_high": 0.57
   },
@@ -596,7 +636,7 @@
         "price": 25.6
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 20826,
     "start_price": 25.43,
     "last_price": 25.6,
     "historical_high": 62.34,
@@ -643,11 +683,15 @@
       {
         "time": "22:01",
         "price": 1.17
+      },
+      {
+        "time": "10:00",
+        "price": 1.18
       }
     ],
     "csqaq_id": 15503,
     "start_price": 1.17,
-    "last_price": 1.17,
+    "last_price": 1.18,
     "historical_high": 2.0,
     "daily_alert_high": 1.17
   },
@@ -685,11 +729,15 @@
       {
         "time": "00:00",
         "price": 1.07
+      },
+      {
+        "time": "10:00",
+        "price": 0.96
       }
     ],
     "csqaq_id": 21609,
     "start_price": 1.06,
-    "last_price": 1.07,
+    "last_price": 0.96,
     "historical_high": 1.99,
     "daily_alert_high": 1.06
   },
@@ -708,13 +756,17 @@
       {
         "time": "00:00",
         "price": 5.1
+      },
+      {
+        "time": "10:00",
+        "price": 5.34
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.14,
-    "last_price": 5.1,
+    "last_price": 5.34,
     "historical_high": 11.62,
-    "daily_alert_high": 5.14
+    "daily_alert_high": 5.34
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -728,13 +780,17 @@
       {
         "time": "00:00",
         "price": 1.4
+      },
+      {
+        "time": "10:00",
+        "price": 1.42
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.39,
-    "last_price": 1.4,
+    "last_price": 1.42,
     "historical_high": 2.26,
-    "daily_alert_high": 1.39
+    "daily_alert_high": 1.42
   },
   "FAMAS | Byproduct (Factory New)": {
     "history": []
@@ -773,13 +829,17 @@
       {
         "time": "00:00",
         "price": 0.82
+      },
+      {
+        "time": "10:00",
+        "price": 1.02
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.89,
-    "last_price": 0.82,
+    "last_price": 1.02,
     "historical_high": 1.23,
-    "daily_alert_high": 0.89
+    "daily_alert_high": 1.02
   },
   "MP9 | Bee-Tron (Well-Worn)": {
     "history": []
