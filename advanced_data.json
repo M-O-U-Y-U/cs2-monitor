@@ -18,11 +18,15 @@
       {
         "time": "10:00",
         "price": 0.69
+      },
+      {
+        "time": "12:00",
+        "price": 0.68
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.61,
-    "last_price": 0.69,
+    "last_price": 0.68,
     "historical_high": 1.75,
     "daily_alert_high": 0.69
   },
@@ -490,13 +494,17 @@
       {
         "time": "10:00",
         "price": 1.1
+      },
+      {
+        "time": "12:00",
+        "price": 1.17
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.03,
-    "last_price": 1.1,
+    "last_price": 1.17,
     "historical_high": 2.89,
-    "daily_alert_high": 1.1
+    "daily_alert_high": 1.17
   },
   "Souvenir Charm | Austin 2025 Highlight | Techno4K Almost The Hero": {
     "history": [
@@ -760,11 +768,15 @@
       {
         "time": "10:00",
         "price": 5.34
+      },
+      {
+        "time": "12:00",
+        "price": 5.32
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.14,
-    "last_price": 5.34,
+    "last_price": 5.32,
     "historical_high": 11.62,
     "daily_alert_high": 5.34
   },
@@ -833,11 +845,15 @@
       {
         "time": "10:00",
         "price": 1.02
+      },
+      {
+        "time": "12:00",
+        "price": 0.96
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.89,
-    "last_price": 1.02,
+    "last_price": 0.96,
     "historical_high": 1.23,
     "daily_alert_high": 1.02
   },
