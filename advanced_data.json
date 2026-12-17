@@ -531,26 +531,34 @@
       {
         "time": "昨日收盘",
         "price": 0.55
+      },
+      {
+        "time": "08:00",
+        "price": 0.57
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 14742,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.57,
     "historical_high": 0.93,
-    "daily_alert_high": 0.55
+    "daily_alert_high": 0.57
   },
   "StatTrak™ Negev | Ultralight (Field-Tested)": {
     "history": [
       {
         "time": "22:01",
         "price": 0.55
+      },
+      {
+        "time": "08:00",
+        "price": 0.58
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.58,
     "historical_high": 0.88,
-    "daily_alert_high": 0.55
+    "daily_alert_high": 0.58
   },
   "Sticker | ZywOo | Budapest 2025": {
     "history": []
@@ -582,11 +590,15 @@
       {
         "time": "22:01",
         "price": 25.43
+      },
+      {
+        "time": "08:00",
+        "price": 25.6
       }
     ],
-    "csqaq_id": 20826,
+    "csqaq_id": null,
     "start_price": 25.43,
-    "last_price": 25.43,
+    "last_price": 25.6,
     "historical_high": 62.34,
     "daily_alert_high": 25.43
   },
@@ -595,13 +607,17 @@
       {
         "time": "22:01",
         "price": 1.86
+      },
+      {
+        "time": "08:00",
+        "price": 1.92
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.86,
-    "last_price": 1.86,
+    "last_price": 1.92,
     "historical_high": 3.04,
-    "daily_alert_high": 1.86
+    "daily_alert_high": 1.92
   },
   "Souvenir AUG | Snake Pit (Field-Tested)": {
     "history": [
