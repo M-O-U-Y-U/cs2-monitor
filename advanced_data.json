@@ -10,13 +10,17 @@
       {
         "time": "昨日收盘",
         "price": 0.67
+      },
+      {
+        "time": "10:01",
+        "price": 0.73
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.67,
-    "last_price": 0.67,
+    "last_price": 0.73,
     "historical_high": 1.75,
-    "daily_alert_high": 0.67
+    "daily_alert_high": 0.73
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -61,13 +65,17 @@
       {
         "time": "昨日收盘",
         "price": 3.8
+      },
+      {
+        "time": "10:01",
+        "price": 4.0
       }
     ],
     "csqaq_id": 20769,
     "start_price": 3.8,
-    "last_price": 3.8,
+    "last_price": 4.0,
     "historical_high": 8.92,
-    "daily_alert_high": 3.8
+    "daily_alert_high": 4.0
   },
   "StatTrak™ SCAR-20 | Green Marine (Field-Tested)": {
     "history": [
@@ -87,13 +95,17 @@
       {
         "time": "昨日收盘",
         "price": 1.25
+      },
+      {
+        "time": "10:01",
+        "price": 1.28
       }
     ],
     "csqaq_id": 3293,
     "start_price": 1.25,
-    "last_price": 1.25,
+    "last_price": 1.28,
     "historical_high": 11.06,
-    "daily_alert_high": 1.25
+    "daily_alert_high": 1.28
   },
   "Sealed Graffiti | GGWP (Wire Blue)": {
     "history": []
@@ -157,13 +169,17 @@
       {
         "time": "昨日收盘",
         "price": 2.39
+      },
+      {
+        "time": "10:01",
+        "price": 2.62
       }
     ],
     "csqaq_id": 17916,
     "start_price": 2.39,
-    "last_price": 2.39,
+    "last_price": 2.62,
     "historical_high": 4.66,
-    "daily_alert_high": 2.39
+    "daily_alert_high": 2.62
   },
   "Sealed Graffiti | Loser (SWAT Blue)": {
     "history": []
@@ -186,11 +202,15 @@
       {
         "time": "昨日收盘",
         "price": 1.62
+      },
+      {
+        "time": "10:01",
+        "price": 1.45
       }
     ],
     "csqaq_id": 22213,
     "start_price": 1.62,
-    "last_price": 1.62,
+    "last_price": 1.45,
     "historical_high": 2.49,
     "daily_alert_high": 1.62
   },
@@ -199,11 +219,15 @@
       {
         "time": "昨日收盘",
         "price": 1.55
+      },
+      {
+        "time": "10:01",
+        "price": 1.41
       }
     ],
     "csqaq_id": 14710,
     "start_price": 1.55,
-    "last_price": 1.55,
+    "last_price": 1.41,
     "historical_high": 2.53,
     "daily_alert_high": 1.55
   },
@@ -254,11 +278,15 @@
       {
         "time": "昨日收盘",
         "price": 3.24
+      },
+      {
+        "time": "10:01",
+        "price": 2.56
       }
     ],
     "csqaq_id": 13187,
     "start_price": 3.24,
-    "last_price": 3.24,
+    "last_price": 2.56,
     "historical_high": 7.14,
     "daily_alert_high": 3.24
   },
@@ -300,11 +328,15 @@
       {
         "time": "昨日收盘",
         "price": 0.71
+      },
+      {
+        "time": "10:01",
+        "price": 0.67
       }
     ],
     "csqaq_id": 22167,
     "start_price": 0.71,
-    "last_price": 0.71,
+    "last_price": 0.67,
     "historical_high": 0.99,
     "daily_alert_high": 0.71
   },
@@ -342,11 +374,15 @@
       {
         "time": "昨日收盘",
         "price": 2.67
+      },
+      {
+        "time": "10:01",
+        "price": 2.62
       }
     ],
     "csqaq_id": 8530,
     "start_price": 2.67,
-    "last_price": 2.67,
+    "last_price": 2.62,
     "historical_high": 4.37,
     "daily_alert_high": 2.67
   },
@@ -374,11 +410,15 @@
       {
         "time": "昨日收盘",
         "price": 2.09
+      },
+      {
+        "time": "10:01",
+        "price": 2.01
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 18120,
     "start_price": 2.09,
-    "last_price": 2.09,
+    "last_price": 2.01,
     "historical_high": 3.49,
     "daily_alert_high": 2.09
   },
@@ -421,13 +461,17 @@
       {
         "time": "昨日收盘",
         "price": 1.21
+      },
+      {
+        "time": "10:01",
+        "price": 1.24
       }
     ],
     "csqaq_id": 21900,
     "start_price": 1.21,
-    "last_price": 1.21,
+    "last_price": 1.24,
     "historical_high": 2.49,
-    "daily_alert_high": 1.21
+    "daily_alert_high": 1.24
   },
   "Sticker | Complexity Gaming | Paris 2023": {
     "history": []
@@ -437,24 +481,32 @@
       {
         "time": "昨日收盘",
         "price": 1.84
+      },
+      {
+        "time": "10:01",
+        "price": 1.89
       }
     ],
     "csqaq_id": 21512,
     "start_price": 1.84,
-    "last_price": 1.84,
+    "last_price": 1.89,
     "historical_high": 3.23,
-    "daily_alert_high": 1.84
+    "daily_alert_high": 1.89
   },
   "Revolution Case": {
     "history": [
       {
         "time": "昨日收盘",
         "price": 1.18
+      },
+      {
+        "time": "10:01",
+        "price": 1.06
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.18,
-    "last_price": 1.18,
+    "last_price": 1.06,
     "historical_high": 2.89,
     "daily_alert_high": 1.18
   },
@@ -635,11 +687,15 @@
       {
         "time": "昨日收盘",
         "price": 1.2
+      },
+      {
+        "time": "10:01",
+        "price": 1.14
       }
     ],
     "csqaq_id": 15503,
     "start_price": 1.2,
-    "last_price": 1.2,
+    "last_price": 1.14,
     "historical_high": 2.0,
     "daily_alert_high": 1.2
   },
@@ -673,13 +729,17 @@
       {
         "time": "昨日收盘",
         "price": 0.93
+      },
+      {
+        "time": "10:01",
+        "price": 0.96
       }
     ],
     "csqaq_id": 21609,
     "start_price": 0.93,
-    "last_price": 0.93,
+    "last_price": 0.96,
     "historical_high": 1.99,
-    "daily_alert_high": 0.93
+    "daily_alert_high": 0.96
   },
   "M249 | Sleet (Minimal Wear)": {
     "history": []
@@ -692,13 +752,17 @@
       {
         "time": "昨日收盘",
         "price": 4.97
+      },
+      {
+        "time": "10:01",
+        "price": 5.32
       }
     ],
     "csqaq_id": 14675,
     "start_price": 4.97,
-    "last_price": 4.97,
+    "last_price": 5.32,
     "historical_high": 11.62,
-    "daily_alert_high": 4.97
+    "daily_alert_high": 5.32
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -708,13 +772,17 @@
       {
         "time": "昨日收盘",
         "price": 1.37
+      },
+      {
+        "time": "10:01",
+        "price": 1.4
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.37,
-    "last_price": 1.37,
+    "last_price": 1.4,
     "historical_high": 2.26,
-    "daily_alert_high": 1.37
+    "daily_alert_high": 1.4
   },
   "FAMAS | Byproduct (Factory New)": {
     "history": []
@@ -749,11 +817,15 @@
       {
         "time": "昨日收盘",
         "price": 0.88
+      },
+      {
+        "time": "10:01",
+        "price": 0.85
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.88,
-    "last_price": 0.88,
+    "last_price": 0.85,
     "historical_high": 1.23,
     "daily_alert_high": 0.88
   },
