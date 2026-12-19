@@ -527,11 +527,15 @@
       {
         "time": "昨日收盘",
         "price": 0.53
+      },
+      {
+        "time": "08:00",
+        "price": 0.55
       }
     ],
     "csqaq_id": 14742,
     "start_price": 0.53,
-    "last_price": 0.53,
+    "last_price": 0.55,
     "historical_high": 0.93,
     "daily_alert_high": 0.57
   },
@@ -540,11 +544,15 @@
       {
         "time": "昨日收盘",
         "price": 0.52
+      },
+      {
+        "time": "08:00",
+        "price": 0.54
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 18780,
     "start_price": 0.52,
-    "last_price": 0.52,
+    "last_price": 0.54,
     "historical_high": 0.88,
     "daily_alert_high": 0.57
   },
@@ -578,13 +586,17 @@
       {
         "time": "昨日收盘",
         "price": 25.67
+      },
+      {
+        "time": "08:00",
+        "price": 26.8
       }
     ],
     "csqaq_id": 20826,
     "start_price": 25.67,
-    "last_price": 25.67,
+    "last_price": 26.8,
     "historical_high": 62.34,
-    "daily_alert_high": 25.6
+    "daily_alert_high": 26.8
   },
   "StatTrak™ P90 | Grim (Field-Tested)": {
     "history": [
