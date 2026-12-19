@@ -14,11 +14,15 @@
       {
         "time": "10:01",
         "price": 0.73
+      },
+      {
+        "time": "12:00",
+        "price": 0.72
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.67,
-    "last_price": 0.73,
+    "last_price": 0.72,
     "historical_high": 1.75,
     "daily_alert_high": 0.73
   },
@@ -502,11 +506,15 @@
       {
         "time": "10:01",
         "price": 1.06
+      },
+      {
+        "time": "12:00",
+        "price": 1.15
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.18,
-    "last_price": 1.06,
+    "last_price": 1.15,
     "historical_high": 2.89,
     "daily_alert_high": 1.18
   },
@@ -710,11 +718,15 @@
       {
         "time": "昨日收盘",
         "price": 1.34
+      },
+      {
+        "time": "12:00",
+        "price": 1.33
       }
     ],
     "csqaq_id": 25098,
     "start_price": 1.34,
-    "last_price": 1.34,
+    "last_price": 1.33,
     "historical_high": 6.5,
     "daily_alert_high": 1.34
   },
@@ -733,11 +745,15 @@
       {
         "time": "10:01",
         "price": 0.96
+      },
+      {
+        "time": "12:00",
+        "price": 0.92
       }
     ],
     "csqaq_id": 21609,
     "start_price": 0.93,
-    "last_price": 0.96,
+    "last_price": 0.92,
     "historical_high": 1.99,
     "daily_alert_high": 0.96
   },
@@ -756,13 +772,17 @@
       {
         "time": "10:01",
         "price": 5.32
+      },
+      {
+        "time": "12:00",
+        "price": 5.4
       }
     ],
     "csqaq_id": 14675,
     "start_price": 4.97,
-    "last_price": 5.32,
+    "last_price": 5.4,
     "historical_high": 11.62,
-    "daily_alert_high": 5.32
+    "daily_alert_high": 5.4
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -821,11 +841,15 @@
       {
         "time": "10:01",
         "price": 0.85
+      },
+      {
+        "time": "12:00",
+        "price": 0.88
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.88,
-    "last_price": 0.85,
+    "last_price": 0.88,
     "historical_high": 1.23,
     "daily_alert_high": 0.88
   },
