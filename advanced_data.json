@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_report_date": "2026-12-19"
+    "last_report_date": "2026-12-20"
   },
   "MAG-7 | Copper Oxide (Field-Tested)": {
     "history": []
@@ -577,19 +577,11 @@
     "history": [
       {
         "time": "昨日收盘",
-        "price": 26.8
-      },
-      {
-        "time": "08:00",
-        "price": 25.14
-      },
-      {
-        "time": "20:00",
         "price": 25.76
       }
     ],
     "csqaq_id": 20826,
-    "start_price": 26.8,
+    "start_price": 25.76,
     "last_price": 25.76,
     "historical_high": 62.34,
     "daily_alert_high": 26.8
@@ -598,15 +590,11 @@
     "history": [
       {
         "time": "昨日收盘",
-        "price": 1.66
-      },
-      {
-        "time": "08:00",
         "price": 1.7
       }
     ],
     "csqaq_id": 3873,
-    "start_price": 1.66,
+    "start_price": 1.7,
     "last_price": 1.7,
     "historical_high": 3.04,
     "daily_alert_high": 1.86
