@@ -65,11 +65,15 @@
       {
         "time": "08:40",
         "price": 4.34
+      },
+      {
+        "time": "10:00",
+        "price": 4.37
       }
     ],
     "csqaq_id": 20769,
     "start_price": 4.0,
-    "last_price": 4.34,
+    "last_price": 4.37,
     "historical_high": 8.92,
     "daily_alert_high": 4.34
   },
@@ -489,11 +493,15 @@
       {
         "time": "08:40",
         "price": 1.86
+      },
+      {
+        "time": "10:00",
+        "price": 1.84
       }
     ],
     "csqaq_id": 21512,
     "start_price": 1.89,
-    "last_price": 1.86,
+    "last_price": 1.84,
     "historical_high": 3.23,
     "daily_alert_high": 1.89
   },
@@ -604,11 +612,15 @@
       {
         "time": "08:40",
         "price": 0.52
+      },
+      {
+        "time": "10:00",
+        "price": 0.55
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.55,
-    "last_price": 0.52,
+    "last_price": 0.55,
     "historical_high": 0.88,
     "daily_alert_high": 0.57
   },
@@ -699,11 +711,15 @@
       {
         "time": "08:40",
         "price": 1.03
+      },
+      {
+        "time": "10:00",
+        "price": 1.1
       }
     ],
     "csqaq_id": 15503,
     "start_price": 1.14,
-    "last_price": 1.03,
+    "last_price": 1.1,
     "historical_high": 2.0,
     "daily_alert_high": 1.2
   },
@@ -741,11 +757,15 @@
       {
         "time": "08:40",
         "price": 0.93
+      },
+      {
+        "time": "10:00",
+        "price": 0.95
       }
     ],
     "csqaq_id": 21609,
     "start_price": 0.92,
-    "last_price": 0.93,
+    "last_price": 0.95,
     "historical_high": 1.99,
     "daily_alert_high": 0.96
   },
@@ -764,11 +784,15 @@
       {
         "time": "08:40",
         "price": 5.52
+      },
+      {
+        "time": "10:00",
+        "price": 5.36
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.4,
-    "last_price": 5.52,
+    "last_price": 5.36,
     "historical_high": 11.62,
     "daily_alert_high": 5.52
   },
@@ -784,11 +808,15 @@
       {
         "time": "08:40",
         "price": 1.33
+      },
+      {
+        "time": "10:00",
+        "price": 1.34
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.4,
-    "last_price": 1.33,
+    "last_price": 1.34,
     "historical_high": 2.26,
     "daily_alert_high": 1.4
   },
@@ -825,13 +853,17 @@
       {
         "time": "昨日收盘",
         "price": 0.88
+      },
+      {
+        "time": "10:00",
+        "price": 1.02
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.88,
-    "last_price": 0.88,
+    "last_price": 1.02,
     "historical_high": 1.23,
-    "daily_alert_high": 0.88
+    "daily_alert_high": 1.02
   },
   "MP9 | Bee-Tron (Well-Worn)": {
     "history": []
