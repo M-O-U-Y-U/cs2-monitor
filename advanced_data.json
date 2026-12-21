@@ -61,13 +61,17 @@
       {
         "time": "昨日收盘",
         "price": 4.0
+      },
+      {
+        "time": "08:40",
+        "price": 4.34
       }
     ],
     "csqaq_id": 20769,
     "start_price": 4.0,
-    "last_price": 4.0,
+    "last_price": 4.34,
     "historical_high": 8.92,
-    "daily_alert_high": 4.0
+    "daily_alert_high": 4.34
   },
   "StatTrak™ SCAR-20 | Green Marine (Field-Tested)": {
     "history": [
@@ -87,11 +91,15 @@
       {
         "time": "昨日收盘",
         "price": 1.28
+      },
+      {
+        "time": "08:40",
+        "price": 1.25
       }
     ],
     "csqaq_id": 3293,
     "start_price": 1.28,
-    "last_price": 1.28,
+    "last_price": 1.25,
     "historical_high": 11.06,
     "daily_alert_high": 1.28
   },
@@ -103,13 +111,17 @@
       {
         "time": "昨日收盘",
         "price": 1.1
+      },
+      {
+        "time": "08:40",
+        "price": 1.12
       }
     ],
     "csqaq_id": 20658,
     "start_price": 1.1,
-    "last_price": 1.1,
+    "last_price": 1.12,
     "historical_high": 3.28,
-    "daily_alert_high": 1.1
+    "daily_alert_high": 1.12
   },
   "StatTrak™ Nova | Wood Fired (Field-Tested)": {
     "history": [
@@ -157,11 +169,15 @@
       {
         "time": "昨日收盘",
         "price": 2.62
+      },
+      {
+        "time": "08:40",
+        "price": 2.15
       }
     ],
     "csqaq_id": 17916,
     "start_price": 2.62,
-    "last_price": 2.62,
+    "last_price": 2.15,
     "historical_high": 4.66,
     "daily_alert_high": 2.62
   },
@@ -186,11 +202,15 @@
       {
         "time": "昨日收盘",
         "price": 1.45
+      },
+      {
+        "time": "08:40",
+        "price": 1.54
       }
     ],
     "csqaq_id": 22213,
     "start_price": 1.45,
-    "last_price": 1.45,
+    "last_price": 1.54,
     "historical_high": 2.49,
     "daily_alert_high": 1.62
   },
@@ -199,11 +219,15 @@
       {
         "time": "昨日收盘",
         "price": 1.41
+      },
+      {
+        "time": "08:40",
+        "price": 1.47
       }
     ],
     "csqaq_id": 14710,
     "start_price": 1.41,
-    "last_price": 1.41,
+    "last_price": 1.47,
     "historical_high": 2.53,
     "daily_alert_high": 1.55
   },
@@ -225,11 +249,15 @@
       {
         "time": "昨日收盘",
         "price": 3.62
+      },
+      {
+        "time": "08:40",
+        "price": 3.46
       }
     ],
     "csqaq_id": 14751,
     "start_price": 3.62,
-    "last_price": 3.62,
+    "last_price": 3.46,
     "historical_high": 6.16,
     "daily_alert_high": 3.62
   },
@@ -254,13 +282,17 @@
       {
         "time": "昨日收盘",
         "price": 2.56
+      },
+      {
+        "time": "08:40",
+        "price": 3.39
       }
     ],
     "csqaq_id": 13187,
     "start_price": 2.56,
-    "last_price": 2.56,
+    "last_price": 3.39,
     "historical_high": 7.14,
-    "daily_alert_high": 3.24
+    "daily_alert_high": 3.39
   },
   "Desert Eagle | Bronze Deco (Minimal Wear)": {
     "history": [
@@ -300,11 +332,15 @@
       {
         "time": "昨日收盘",
         "price": 0.67
+      },
+      {
+        "time": "08:40",
+        "price": 0.68
       }
     ],
     "csqaq_id": 22167,
     "start_price": 0.67,
-    "last_price": 0.67,
+    "last_price": 0.68,
     "historical_high": 0.99,
     "daily_alert_high": 0.71
   },
@@ -342,11 +378,15 @@
       {
         "time": "昨日收盘",
         "price": 2.62
+      },
+      {
+        "time": "08:40",
+        "price": 2.61
       }
     ],
     "csqaq_id": 8530,
     "start_price": 2.62,
-    "last_price": 2.62,
+    "last_price": 2.61,
     "historical_high": 4.37,
     "daily_alert_high": 2.67
   },
@@ -374,11 +414,15 @@
       {
         "time": "昨日收盘",
         "price": 2.01
+      },
+      {
+        "time": "08:40",
+        "price": 1.8
       }
     ],
     "csqaq_id": 18120,
     "start_price": 2.01,
-    "last_price": 2.01,
+    "last_price": 1.8,
     "historical_high": 3.49,
     "daily_alert_high": 2.09
   },
@@ -421,11 +465,15 @@
       {
         "time": "昨日收盘",
         "price": 1.24
+      },
+      {
+        "time": "08:40",
+        "price": 1.18
       }
     ],
     "csqaq_id": 21900,
     "start_price": 1.24,
-    "last_price": 1.24,
+    "last_price": 1.18,
     "historical_high": 2.49,
     "daily_alert_high": 1.24
   },
@@ -437,11 +485,15 @@
       {
         "time": "昨日收盘",
         "price": 1.89
+      },
+      {
+        "time": "08:40",
+        "price": 1.86
       }
     ],
     "csqaq_id": 21512,
     "start_price": 1.89,
-    "last_price": 1.89,
+    "last_price": 1.86,
     "historical_high": 3.23,
     "daily_alert_high": 1.89
   },
@@ -450,11 +502,15 @@
       {
         "time": "昨日收盘",
         "price": 1.15
+      },
+      {
+        "time": "08:40",
+        "price": 1.04
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.15,
-    "last_price": 1.15,
+    "last_price": 1.04,
     "historical_high": 2.89,
     "daily_alert_high": 1.18
   },
@@ -463,13 +519,17 @@
       {
         "time": "昨日收盘",
         "price": 0.54
+      },
+      {
+        "time": "08:40",
+        "price": 0.61
       }
     ],
     "csqaq_id": 23476,
     "start_price": 0.54,
-    "last_price": 0.54,
+    "last_price": 0.61,
     "historical_high": 3.15,
-    "daily_alert_high": 0.54
+    "daily_alert_high": 0.61
   },
   "Sticker | GamerLegion | Budapest 2025": {
     "history": []
@@ -540,11 +600,15 @@
       {
         "time": "昨日收盘",
         "price": 0.55
+      },
+      {
+        "time": "08:40",
+        "price": 0.52
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.52,
     "historical_high": 0.88,
     "daily_alert_high": 0.57
   },
@@ -578,11 +642,15 @@
       {
         "time": "昨日收盘",
         "price": 25.76
+      },
+      {
+        "time": "08:40",
+        "price": 26.79
       }
     ],
     "csqaq_id": 20826,
     "start_price": 25.76,
-    "last_price": 25.76,
+    "last_price": 26.79,
     "historical_high": 62.34,
     "daily_alert_high": 26.8
   },
@@ -591,11 +659,15 @@
       {
         "time": "昨日收盘",
         "price": 1.7
+      },
+      {
+        "time": "08:40",
+        "price": 1.65
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.7,
-    "last_price": 1.7,
+    "last_price": 1.65,
     "historical_high": 3.04,
     "daily_alert_high": 1.86
   },
@@ -623,11 +695,15 @@
       {
         "time": "昨日收盘",
         "price": 1.14
+      },
+      {
+        "time": "08:40",
+        "price": 1.03
       }
     ],
     "csqaq_id": 15503,
     "start_price": 1.14,
-    "last_price": 1.14,
+    "last_price": 1.03,
     "historical_high": 2.0,
     "daily_alert_high": 1.2
   },
@@ -661,11 +737,15 @@
       {
         "time": "昨日收盘",
         "price": 0.92
+      },
+      {
+        "time": "08:40",
+        "price": 0.93
       }
     ],
     "csqaq_id": 21609,
     "start_price": 0.92,
-    "last_price": 0.92,
+    "last_price": 0.93,
     "historical_high": 1.99,
     "daily_alert_high": 0.96
   },
@@ -680,13 +760,17 @@
       {
         "time": "昨日收盘",
         "price": 5.4
+      },
+      {
+        "time": "08:40",
+        "price": 5.52
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.4,
-    "last_price": 5.4,
+    "last_price": 5.52,
     "historical_high": 11.62,
-    "daily_alert_high": 5.4
+    "daily_alert_high": 5.52
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -696,11 +780,15 @@
       {
         "time": "昨日收盘",
         "price": 1.4
+      },
+      {
+        "time": "08:40",
+        "price": 1.33
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.4,
-    "last_price": 1.4,
+    "last_price": 1.33,
     "historical_high": 2.26,
     "daily_alert_high": 1.4
   },
