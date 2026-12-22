@@ -527,11 +527,15 @@
       {
         "time": "22:00",
         "price": 0.55
+      },
+      {
+        "time": "08:00",
+        "price": 0.52
       }
     ],
     "csqaq_id": 14742,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.52,
     "historical_high": 0.93,
     "daily_alert_high": 0.55
   },
@@ -542,7 +546,7 @@
         "price": 0.55
       }
     ],
-    "csqaq_id": 18780,
+    "csqaq_id": null,
     "start_price": 0.55,
     "last_price": 0.55,
     "historical_high": 0.88,
@@ -578,26 +582,34 @@
       {
         "time": "22:00",
         "price": 26.85
+      },
+      {
+        "time": "08:00",
+        "price": 27.44
       }
     ],
     "csqaq_id": 20826,
     "start_price": 26.85,
-    "last_price": 26.85,
+    "last_price": 27.44,
     "historical_high": 62.34,
-    "daily_alert_high": 26.85
+    "daily_alert_high": 27.44
   },
   "StatTrak™ P90 | Grim (Field-Tested)": {
     "history": [
       {
         "time": "22:00",
         "price": 1.64
+      },
+      {
+        "time": "08:00",
+        "price": 1.69
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.64,
-    "last_price": 1.64,
+    "last_price": 1.69,
     "historical_high": 3.04,
-    "daily_alert_high": 1.64
+    "daily_alert_high": 1.69
   },
   "Souvenir AUG | Snake Pit (Field-Tested)": {
     "history": [
