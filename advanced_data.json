@@ -542,7 +542,7 @@
         "price": 0.55
       }
     ],
-    "csqaq_id": 18780,
+    "csqaq_id": null,
     "start_price": 0.55,
     "last_price": 0.55,
     "historical_high": 0.88,
@@ -578,24 +578,32 @@
       {
         "time": "22:01",
         "price": 28.75
+      },
+      {
+        "time": "08:00",
+        "price": 29.06
       }
     ],
     "csqaq_id": 20826,
     "start_price": 28.75,
-    "last_price": 28.75,
+    "last_price": 29.06,
     "historical_high": 62.34,
-    "daily_alert_high": 28.75
+    "daily_alert_high": 29.06
   },
   "StatTrak™ P90 | Grim (Field-Tested)": {
     "history": [
       {
         "time": "22:01",
         "price": 1.65
+      },
+      {
+        "time": "08:00",
+        "price": 1.62
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.65,
-    "last_price": 1.65,
+    "last_price": 1.62,
     "historical_high": 3.04,
     "daily_alert_high": 1.65
   },
