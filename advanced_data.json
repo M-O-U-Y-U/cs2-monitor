@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_report_date": "2026-12-22"
+    "last_report_date": "2026-12-23"
   },
   "MAG-7 | Copper Oxide (Field-Tested)": {
     "history": []
@@ -9,14 +9,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 0.71
+        "price": 0.72
       }
     ],
-    "csqaq_id": 19521,
-    "start_price": 0.71,
-    "last_price": 0.71,
+    "csqaq_id": null,
+    "start_price": 0.72,
+    "last_price": 0.72,
     "historical_high": 1.75,
-    "daily_alert_high": 0.71
+    "daily_alert_high": 0.72
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -60,14 +60,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 4.45
+        "price": 4.68
       }
     ],
-    "csqaq_id": 20769,
-    "start_price": 4.45,
-    "last_price": 4.45,
+    "csqaq_id": null,
+    "start_price": 4.68,
+    "last_price": 4.68,
     "historical_high": 8.92,
-    "daily_alert_high": 4.45
+    "daily_alert_high": 4.68
   },
   "StatTrak™ SCAR-20 | Green Marine (Field-Tested)": {
     "history": [
@@ -86,14 +86,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.3
+        "price": 1.31
       }
     ],
     "csqaq_id": 3293,
-    "start_price": 1.3,
-    "last_price": 1.3,
+    "start_price": 1.31,
+    "last_price": 1.31,
     "historical_high": 11.06,
-    "daily_alert_high": 1.3
+    "daily_alert_high": 1.31
   },
   "Sealed Graffiti | GGWP (Wire Blue)": {
     "history": []
@@ -156,14 +156,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 2.56
+        "price": 2.3
       }
     ],
     "csqaq_id": 17916,
-    "start_price": 2.56,
-    "last_price": 2.56,
+    "start_price": 2.3,
+    "last_price": 2.3,
     "historical_high": 4.66,
-    "daily_alert_high": 2.56
+    "daily_alert_high": 2.3
   },
   "Sealed Graffiti | Loser (SWAT Blue)": {
     "history": []
@@ -185,27 +185,27 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.55
+        "price": 1.69
       }
     ],
     "csqaq_id": 22213,
-    "start_price": 1.55,
-    "last_price": 1.55,
+    "start_price": 1.69,
+    "last_price": 1.69,
     "historical_high": 2.49,
-    "daily_alert_high": 1.55
+    "daily_alert_high": 1.69
   },
   "StatTrak™ Five-SeveN | Scrawl (Minimal Wear)": {
     "history": [
       {
         "time": "22:01",
-        "price": 1.47
+        "price": 1.5
       }
     ],
-    "csqaq_id": 14710,
-    "start_price": 1.47,
-    "last_price": 1.47,
+    "csqaq_id": null,
+    "start_price": 1.5,
+    "last_price": 1.5,
     "historical_high": 2.53,
-    "daily_alert_high": 1.47
+    "daily_alert_high": 1.5
   },
   "MP9 | Pine (Factory New)": {
     "history": [
@@ -224,14 +224,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 3.62
+        "price": 3.75
       }
     ],
     "csqaq_id": 14751,
-    "start_price": 3.62,
-    "last_price": 3.62,
+    "start_price": 3.75,
+    "last_price": 3.75,
     "historical_high": 6.16,
-    "daily_alert_high": 3.62
+    "daily_alert_high": 3.75
   },
   "Sawed-Off | Spirit Board (Well-Worn)": {
     "history": [
@@ -253,14 +253,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 2.89
+        "price": 2.87
       }
     ],
     "csqaq_id": 13187,
-    "start_price": 2.89,
-    "last_price": 2.89,
+    "start_price": 2.87,
+    "last_price": 2.87,
     "historical_high": 7.14,
-    "daily_alert_high": 2.89
+    "daily_alert_high": 2.87
   },
   "Desert Eagle | Bronze Deco (Minimal Wear)": {
     "history": [
@@ -420,14 +420,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.25
+        "price": 1.18
       }
     ],
     "csqaq_id": 21900,
-    "start_price": 1.25,
-    "last_price": 1.25,
+    "start_price": 1.18,
+    "last_price": 1.18,
     "historical_high": 2.49,
-    "daily_alert_high": 1.25
+    "daily_alert_high": 1.18
   },
   "Sticker | Complexity Gaming | Paris 2023": {
     "history": []
@@ -436,14 +436,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.88
+        "price": 2.0
       }
     ],
-    "csqaq_id": null,
-    "start_price": 1.88,
-    "last_price": 1.88,
+    "csqaq_id": 21512,
+    "start_price": 2.0,
+    "last_price": 2.0,
     "historical_high": 3.23,
-    "daily_alert_high": 1.88
+    "daily_alert_high": 2.0
   },
   "Revolution Case": {
     "history": [
@@ -465,7 +465,7 @@
         "price": 0.61
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 23476,
     "start_price": 0.61,
     "last_price": 0.61,
     "historical_high": 3.15,
@@ -529,7 +529,7 @@
         "price": 0.55
       }
     ],
-    "csqaq_id": 14742,
+    "csqaq_id": null,
     "start_price": 0.55,
     "last_price": 0.55,
     "historical_high": 0.93,
@@ -577,19 +577,11 @@
     "history": [
       {
         "time": "22:01",
-        "price": 28.75
-      },
-      {
-        "time": "08:00",
-        "price": 29.06
-      },
-      {
-        "time": "20:00",
         "price": 29.57
       }
     ],
     "csqaq_id": 20826,
-    "start_price": 28.75,
+    "start_price": 29.57,
     "last_price": 29.57,
     "historical_high": 62.34,
     "daily_alert_high": 29.57
@@ -598,19 +590,11 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.65
-      },
-      {
-        "time": "08:00",
-        "price": 1.62
-      },
-      {
-        "time": "20:00",
         "price": 1.92
       }
     ],
-    "csqaq_id": null,
-    "start_price": 1.65,
+    "csqaq_id": 3873,
+    "start_price": 1.92,
     "last_price": 1.92,
     "historical_high": 3.04,
     "daily_alert_high": 1.92
@@ -638,14 +622,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.1
+        "price": 1.03
       }
     ],
-    "csqaq_id": null,
-    "start_price": 1.1,
-    "last_price": 1.1,
+    "csqaq_id": 15503,
+    "start_price": 1.03,
+    "last_price": 1.03,
     "historical_high": 2.0,
-    "daily_alert_high": 1.1
+    "daily_alert_high": 1.03
   },
   "Tec-9 | Raw Ceramic (Field-Tested)": {
     "history": []
@@ -657,14 +641,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.39
+        "price": 1.33
       }
     ],
     "csqaq_id": 25098,
-    "start_price": 1.39,
-    "last_price": 1.39,
+    "start_price": 1.33,
+    "last_price": 1.33,
     "historical_high": 6.5,
-    "daily_alert_high": 1.39
+    "daily_alert_high": 1.33
   },
   "PP-Bizon | Thermal Currents (Field-Tested)": {
     "history": []
@@ -676,14 +660,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 0.99
+        "price": 1.01
       }
     ],
     "csqaq_id": 21609,
-    "start_price": 0.99,
-    "last_price": 0.99,
+    "start_price": 1.01,
+    "last_price": 1.01,
     "historical_high": 1.99,
-    "daily_alert_high": 0.99
+    "daily_alert_high": 1.01
   },
   "M249 | Sleet (Minimal Wear)": {
     "history": []
@@ -695,14 +679,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 5.33
+        "price": 5.02
       }
     ],
     "csqaq_id": 14675,
-    "start_price": 5.33,
-    "last_price": 5.33,
+    "start_price": 5.02,
+    "last_price": 5.02,
     "historical_high": 11.62,
-    "daily_alert_high": 5.33
+    "daily_alert_high": 5.02
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -711,14 +695,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.36
+        "price": 1.25
       }
     ],
     "csqaq_id": 21860,
-    "start_price": 1.36,
-    "last_price": 1.36,
+    "start_price": 1.25,
+    "last_price": 1.25,
     "historical_high": 2.26,
-    "daily_alert_high": 1.36
+    "daily_alert_high": 1.25
   },
   "FAMAS | Byproduct (Factory New)": {
     "history": []
@@ -752,14 +736,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 0.83
+        "price": 0.85
       }
     ],
     "csqaq_id": 25011,
-    "start_price": 0.83,
-    "last_price": 0.83,
+    "start_price": 0.85,
+    "last_price": 0.85,
     "historical_high": 1.23,
-    "daily_alert_high": 0.83
+    "daily_alert_high": 0.85
   },
   "MP9 | Bee-Tron (Well-Worn)": {
     "history": []
