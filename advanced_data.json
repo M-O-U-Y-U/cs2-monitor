@@ -542,7 +542,7 @@
         "price": 0.55
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 18780,
     "start_price": 0.55,
     "last_price": 0.55,
     "historical_high": 0.88,
@@ -578,11 +578,15 @@
       {
         "time": "22:01",
         "price": 29.57
+      },
+      {
+        "time": "08:00",
+        "price": 29.1
       }
     ],
     "csqaq_id": 20826,
     "start_price": 29.57,
-    "last_price": 29.57,
+    "last_price": 29.1,
     "historical_high": 62.34,
     "daily_alert_high": 29.57
   },
@@ -591,11 +595,15 @@
       {
         "time": "22:01",
         "price": 1.92
+      },
+      {
+        "time": "08:00",
+        "price": 1.65
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.92,
-    "last_price": 1.92,
+    "last_price": 1.65,
     "historical_high": 3.04,
     "daily_alert_high": 1.92
   },
