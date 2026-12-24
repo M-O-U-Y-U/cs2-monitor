@@ -10,13 +10,17 @@
       {
         "time": "22:01",
         "price": 0.72
+      },
+      {
+        "time": "10:01",
+        "price": 0.78
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.72,
-    "last_price": 0.72,
+    "last_price": 0.78,
     "historical_high": 1.75,
-    "daily_alert_high": 0.72
+    "daily_alert_high": 0.78
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -61,13 +65,17 @@
       {
         "time": "22:01",
         "price": 4.68
+      },
+      {
+        "time": "10:01",
+        "price": 4.74
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 20769,
     "start_price": 4.68,
-    "last_price": 4.68,
+    "last_price": 4.74,
     "historical_high": 8.92,
-    "daily_alert_high": 4.68
+    "daily_alert_high": 4.74
   },
   "StatTrak™ SCAR-20 | Green Marine (Field-Tested)": {
     "history": [
@@ -87,11 +95,15 @@
       {
         "time": "22:01",
         "price": 1.31
+      },
+      {
+        "time": "10:01",
+        "price": 1.32
       }
     ],
     "csqaq_id": 3293,
     "start_price": 1.31,
-    "last_price": 1.31,
+    "last_price": 1.32,
     "historical_high": 11.06,
     "daily_alert_high": 1.31
   },
@@ -157,13 +169,17 @@
       {
         "time": "22:01",
         "price": 2.3
+      },
+      {
+        "time": "10:01",
+        "price": 2.33
       }
     ],
     "csqaq_id": 17916,
     "start_price": 2.3,
-    "last_price": 2.3,
+    "last_price": 2.33,
     "historical_high": 4.66,
-    "daily_alert_high": 2.3
+    "daily_alert_high": 2.33
   },
   "Sealed Graffiti | Loser (SWAT Blue)": {
     "history": []
@@ -186,11 +202,15 @@
       {
         "time": "22:01",
         "price": 1.69
+      },
+      {
+        "time": "10:01",
+        "price": 1.54
       }
     ],
     "csqaq_id": 22213,
     "start_price": 1.69,
-    "last_price": 1.69,
+    "last_price": 1.54,
     "historical_high": 2.49,
     "daily_alert_high": 1.69
   },
@@ -201,7 +221,7 @@
         "price": 1.5
       }
     ],
-    "csqaq_id": null,
+    "csqaq_id": 14710,
     "start_price": 1.5,
     "last_price": 1.5,
     "historical_high": 2.53,
@@ -225,13 +245,17 @@
       {
         "time": "22:01",
         "price": 3.75
+      },
+      {
+        "time": "10:01",
+        "price": 4.03
       }
     ],
     "csqaq_id": 14751,
     "start_price": 3.75,
-    "last_price": 3.75,
+    "last_price": 4.03,
     "historical_high": 6.16,
-    "daily_alert_high": 3.75
+    "daily_alert_high": 4.03
   },
   "Sawed-Off | Spirit Board (Well-Worn)": {
     "history": [
@@ -254,11 +278,15 @@
       {
         "time": "22:01",
         "price": 2.87
+      },
+      {
+        "time": "10:01",
+        "price": 2.78
       }
     ],
     "csqaq_id": 13187,
     "start_price": 2.87,
-    "last_price": 2.87,
+    "last_price": 2.78,
     "historical_high": 7.14,
     "daily_alert_high": 2.87
   },
@@ -300,11 +328,15 @@
       {
         "time": "22:01",
         "price": 0.68
+      },
+      {
+        "time": "10:01",
+        "price": 0.63
       }
     ],
     "csqaq_id": 22167,
     "start_price": 0.68,
-    "last_price": 0.68,
+    "last_price": 0.63,
     "historical_high": 0.99,
     "daily_alert_high": 0.68
   },
@@ -374,11 +406,15 @@
       {
         "time": "22:01",
         "price": 2.0
+      },
+      {
+        "time": "10:01",
+        "price": 1.88
       }
     ],
     "csqaq_id": 18120,
     "start_price": 2.0,
-    "last_price": 2.0,
+    "last_price": 1.88,
     "historical_high": 3.49,
     "daily_alert_high": 2.0
   },
@@ -421,13 +457,17 @@
       {
         "time": "22:01",
         "price": 1.18
+      },
+      {
+        "time": "10:01",
+        "price": 1.25
       }
     ],
     "csqaq_id": 21900,
     "start_price": 1.18,
-    "last_price": 1.18,
+    "last_price": 1.25,
     "historical_high": 2.49,
-    "daily_alert_high": 1.18
+    "daily_alert_high": 1.25
   },
   "Sticker | Complexity Gaming | Paris 2023": {
     "history": []
@@ -437,11 +477,15 @@
       {
         "time": "22:01",
         "price": 2.0
+      },
+      {
+        "time": "10:01",
+        "price": 1.89
       }
     ],
     "csqaq_id": 21512,
     "start_price": 2.0,
-    "last_price": 2.0,
+    "last_price": 1.89,
     "historical_high": 3.23,
     "daily_alert_high": 2.0
   },
@@ -450,13 +494,17 @@
       {
         "time": "22:01",
         "price": 1.03
+      },
+      {
+        "time": "10:01",
+        "price": 1.12
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.03,
-    "last_price": 1.03,
+    "last_price": 1.12,
     "historical_high": 2.89,
-    "daily_alert_high": 1.03
+    "daily_alert_high": 1.12
   },
   "Souvenir Charm | Austin 2025 Highlight | Techno4K Almost The Hero": {
     "history": [
@@ -540,11 +588,15 @@
       {
         "time": "22:01",
         "price": 0.55
+      },
+      {
+        "time": "10:01",
+        "price": 0.52
       }
     ],
     "csqaq_id": 18780,
     "start_price": 0.55,
-    "last_price": 0.55,
+    "last_price": 0.52,
     "historical_high": 0.88,
     "daily_alert_high": 0.55
   },
@@ -599,11 +651,15 @@
       {
         "time": "08:00",
         "price": 1.65
+      },
+      {
+        "time": "10:01",
+        "price": 1.69
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.92,
-    "last_price": 1.65,
+    "last_price": 1.69,
     "historical_high": 3.04,
     "daily_alert_high": 1.92
   },
@@ -631,13 +687,17 @@
       {
         "time": "22:01",
         "price": 1.03
+      },
+      {
+        "time": "10:01",
+        "price": 1.24
       }
     ],
-    "csqaq_id": 15503,
+    "csqaq_id": null,
     "start_price": 1.03,
-    "last_price": 1.03,
+    "last_price": 1.24,
     "historical_high": 2.0,
-    "daily_alert_high": 1.03
+    "daily_alert_high": 1.24
   },
   "Tec-9 | Raw Ceramic (Field-Tested)": {
     "history": []
@@ -650,11 +710,15 @@
       {
         "time": "22:01",
         "price": 1.33
+      },
+      {
+        "time": "10:01",
+        "price": 1.34
       }
     ],
     "csqaq_id": 25098,
     "start_price": 1.33,
-    "last_price": 1.33,
+    "last_price": 1.34,
     "historical_high": 6.5,
     "daily_alert_high": 1.33
   },
@@ -673,11 +737,15 @@
       {
         "time": "00:00",
         "price": 1.04
+      },
+      {
+        "time": "10:01",
+        "price": 0.96
       }
     ],
     "csqaq_id": 21609,
     "start_price": 1.01,
-    "last_price": 1.04,
+    "last_price": 0.96,
     "historical_high": 1.99,
     "daily_alert_high": 1.04
   },
@@ -696,11 +764,15 @@
       {
         "time": "00:00",
         "price": 5.36
+      },
+      {
+        "time": "10:01",
+        "price": 5.35
       }
     ],
     "csqaq_id": 14675,
     "start_price": 5.02,
-    "last_price": 5.36,
+    "last_price": 5.35,
     "historical_high": 11.62,
     "daily_alert_high": 5.36
   },
@@ -716,11 +788,15 @@
       {
         "time": "00:00",
         "price": 1.4
+      },
+      {
+        "time": "10:01",
+        "price": 1.25
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.25,
-    "last_price": 1.4,
+    "last_price": 1.25,
     "historical_high": 2.26,
     "daily_alert_high": 1.4
   },
@@ -761,13 +837,17 @@
       {
         "time": "00:00",
         "price": 0.82
+      },
+      {
+        "time": "10:01",
+        "price": 0.95
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.85,
-    "last_price": 0.82,
+    "last_price": 0.95,
     "historical_high": 1.23,
-    "daily_alert_high": 0.85
+    "daily_alert_high": 0.95
   },
   "MP9 | Bee-Tron (Well-Worn)": {
     "history": []
