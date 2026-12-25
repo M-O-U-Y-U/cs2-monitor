@@ -790,11 +790,15 @@
       {
         "time": "06:00",
         "price": 29.55
+      },
+      {
+        "time": "20:00",
+        "price": 29.5
       }
     ],
     "csqaq_id": 20826,
     "start_price": 29.5,
-    "last_price": 29.55,
+    "last_price": 29.5,
     "historical_high": 62.34,
     "daily_alert_high": 29.5
   },
@@ -823,11 +827,15 @@
       {
         "time": "10:00",
         "price": 1.92
+      },
+      {
+        "time": "20:00",
+        "price": 1.86
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.92,
-    "last_price": 1.92,
+    "last_price": 1.86,
     "historical_high": 3.04,
     "daily_alert_high": 1.92
   },
