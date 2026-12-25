@@ -10,11 +10,15 @@
       {
         "time": "22:00",
         "price": 0.79
+      },
+      {
+        "time": "00:00",
+        "price": 0.75
       }
     ],
     "csqaq_id": 19521,
     "start_price": 0.79,
-    "last_price": 0.79,
+    "last_price": 0.75,
     "historical_high": 1.75,
     "daily_alert_high": 0.79
   },
@@ -450,11 +454,15 @@
       {
         "time": "22:00",
         "price": 1.2
+      },
+      {
+        "time": "00:00",
+        "price": 1.15
       }
     ],
     "csqaq_id": 16283,
     "start_price": 1.2,
-    "last_price": 1.2,
+    "last_price": 1.15,
     "historical_high": 2.89,
     "daily_alert_high": 1.2
   },
@@ -642,13 +650,17 @@
       {
         "time": "22:00",
         "price": 1.53
+      },
+      {
+        "time": "00:00",
+        "price": 1.57
       }
     ],
     "csqaq_id": 25098,
     "start_price": 1.53,
-    "last_price": 1.53,
+    "last_price": 1.57,
     "historical_high": 6.5,
-    "daily_alert_high": 1.53
+    "daily_alert_high": 1.57
   },
   "PP-Bizon | Thermal Currents (Field-Tested)": {
     "history": []
@@ -661,11 +673,15 @@
       {
         "time": "22:00",
         "price": 1.07
+      },
+      {
+        "time": "00:00",
+        "price": 0.96
       }
     ],
     "csqaq_id": 21609,
     "start_price": 1.07,
-    "last_price": 1.07,
+    "last_price": 0.96,
     "historical_high": 1.99,
     "daily_alert_high": 1.07
   },
@@ -680,13 +696,17 @@
       {
         "time": "22:00",
         "price": 6.76
+      },
+      {
+        "time": "00:00",
+        "price": 6.95
       }
     ],
     "csqaq_id": 14675,
     "start_price": 6.76,
-    "last_price": 6.76,
+    "last_price": 6.95,
     "historical_high": 11.62,
-    "daily_alert_high": 6.76
+    "daily_alert_high": 6.95
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -696,11 +716,15 @@
       {
         "time": "22:00",
         "price": 1.33
+      },
+      {
+        "time": "00:00",
+        "price": 1.34
       }
     ],
     "csqaq_id": 21860,
     "start_price": 1.33,
-    "last_price": 1.33,
+    "last_price": 1.34,
     "historical_high": 2.26,
     "daily_alert_high": 1.33
   },
@@ -737,13 +761,17 @@
       {
         "time": "22:00",
         "price": 0.88
+      },
+      {
+        "time": "00:00",
+        "price": 0.89
       }
     ],
     "csqaq_id": 25011,
     "start_price": 0.88,
-    "last_price": 0.88,
+    "last_price": 0.89,
     "historical_high": 1.23,
-    "daily_alert_high": 0.88
+    "daily_alert_high": 0.89
   },
   "MP9 | Bee-Tron (Well-Worn)": {
     "history": []
