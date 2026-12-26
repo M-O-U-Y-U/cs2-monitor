@@ -586,11 +586,15 @@
       {
         "time": "22:00",
         "price": 29.5
+      },
+      {
+        "time": "08:01",
+        "price": 29.55
       }
     ],
     "csqaq_id": 20826,
     "start_price": 29.5,
-    "last_price": 29.5,
+    "last_price": 29.55,
     "historical_high": 62.34,
     "daily_alert_high": 29.5
   },
@@ -599,13 +603,17 @@
       {
         "time": "22:00",
         "price": 1.73
+      },
+      {
+        "time": "08:01",
+        "price": 1.8
       }
     ],
     "csqaq_id": 3873,
     "start_price": 1.73,
-    "last_price": 1.73,
+    "last_price": 1.8,
     "historical_high": 3.04,
-    "daily_alert_high": 1.73
+    "daily_alert_high": 1.8
   },
   "Souvenir AUG | Snake Pit (Field-Tested)": {
     "history": [
