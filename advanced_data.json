@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_report_date": "2026-12-27"
+    "last_report_date": "2026-12-28"
   },
   "MAG-7 | Copper Oxide (Field-Tested)": {
     "history": []
@@ -9,18 +9,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 0.86
-      },
-      {
-        "time": "10:00",
-        "price": 0.88
+        "price": 0.8
       }
     ],
-    "csqaq_id": 19521,
-    "start_price": 0.86,
-    "last_price": 0.88,
+    "csqaq_id": null,
+    "start_price": 0.8,
+    "last_price": 0.8,
     "historical_high": 1.75,
-    "daily_alert_high": 0.88
+    "daily_alert_high": 0.8
   },
   "StatTrak™ Tec-9 | Jambiya (Minimal Wear)": {
     "history": [
@@ -63,24 +59,12 @@
   "Gallery Case": {
     "history": [
       {
-        "time": "22:01",
-        "price": 5.33
-      },
-      {
-        "time": "00:00",
-        "price": 5.2
-      },
-      {
-        "time": "04:00",
-        "price": 5.32
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 5.44
       }
     ],
     "csqaq_id": 20769,
-    "start_price": 5.33,
+    "start_price": 5.44,
     "last_price": 5.44,
     "historical_high": 8.92,
     "daily_alert_high": 5.44
@@ -101,24 +85,12 @@
   "StatTrak™ G3SG1 | Hunter (Battle-Scarred)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.4
-      },
-      {
-        "time": "00:00",
-        "price": 1.3
-      },
-      {
-        "time": "04:00",
-        "price": 1.25
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 1.3
       }
     ],
     "csqaq_id": 3293,
-    "start_price": 1.4,
+    "start_price": 1.3,
     "last_price": 1.3,
     "historical_high": 11.06,
     "daily_alert_high": 1.4
@@ -129,7 +101,7 @@
   "MAG-7 | Wildwood (Factory New)": {
     "history": [
       {
-        "time": "22:01",
+        "time": "昨日收盘",
         "price": 1.12
       }
     ],
@@ -183,24 +155,12 @@
   "Sawed-Off | Black Sand (Minimal Wear)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 2.38
-      },
-      {
-        "time": "00:00",
-        "price": 2.12
-      },
-      {
-        "time": "04:00",
-        "price": 2.03
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 2.09
       }
     ],
     "csqaq_id": 17916,
-    "start_price": 2.38,
+    "start_price": 2.09,
     "last_price": 2.09,
     "historical_high": 4.66,
     "daily_alert_high": 2.38
@@ -224,24 +184,12 @@
   "StatTrak™ XM1014 | Mockingbird (Minimal Wear)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.5
-      },
-      {
-        "time": "02:00",
-        "price": 1.48
-      },
-      {
-        "time": "04:00",
-        "price": 1.5
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 1.55
       }
     ],
     "csqaq_id": 22213,
-    "start_price": 1.5,
+    "start_price": 1.55,
     "last_price": 1.55,
     "historical_high": 2.49,
     "daily_alert_high": 1.55
@@ -249,28 +197,12 @@
   "StatTrak™ Five-SeveN | Scrawl (Minimal Wear)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.47
-      },
-      {
-        "time": "00:00",
-        "price": 1.62
-      },
-      {
-        "time": "02:00",
-        "price": 1.55
-      },
-      {
-        "time": "04:00",
-        "price": 1.62
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 1.5
       }
     ],
     "csqaq_id": 14710,
-    "start_price": 1.47,
+    "start_price": 1.5,
     "last_price": 1.5,
     "historical_high": 2.53,
     "daily_alert_high": 1.62
@@ -291,20 +223,12 @@
   "StatTrak™ PP-Bizon | Space Cat (Well-Worn)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 4.08
-      },
-      {
-        "time": "00:00",
-        "price": 4.04
-      },
-      {
-        "time": "02:00",
+        "time": "昨日收盘",
         "price": 4.09
       }
     ],
     "csqaq_id": 14751,
-    "start_price": 4.08,
+    "start_price": 4.09,
     "last_price": 4.09,
     "historical_high": 6.16,
     "daily_alert_high": 4.09
@@ -328,23 +252,7 @@
   "R8 Revolver | Junk Yard (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 2.92
-      },
-      {
-        "time": "00:00",
-        "price": 2.94
-      },
-      {
-        "time": "02:00",
-        "price": 2.92
-      },
-      {
-        "time": "04:00",
-        "price": 2.93
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 2.92
       }
     ],
@@ -390,20 +298,12 @@
   "StatTrak™ M4A4 | Choppa (Battle-Scarred)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 0.58
-      },
-      {
-        "time": "04:00",
-        "price": 0.7
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 0.71
       }
     ],
     "csqaq_id": 22167,
-    "start_price": 0.58,
+    "start_price": 0.71,
     "last_price": 0.71,
     "historical_high": 0.99,
     "daily_alert_high": 0.71
@@ -440,20 +340,12 @@
   "StatTrak™ Dual Berettas | Shred (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 2.78
-      },
-      {
-        "time": "00:00",
-        "price": 2.69
-      },
-      {
-        "time": "02:00",
+        "time": "昨日收盘",
         "price": 2.54
       }
     ],
     "csqaq_id": 8530,
-    "start_price": 2.78,
+    "start_price": 2.54,
     "last_price": 2.54,
     "historical_high": 4.37,
     "daily_alert_high": 2.78
@@ -480,28 +372,12 @@
   "Nova | Windblown (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 2.14
-      },
-      {
-        "time": "00:00",
-        "price": 2.26
-      },
-      {
-        "time": "02:00",
-        "price": 2.25
-      },
-      {
-        "time": "04:00",
-        "price": 2.22
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 2.15
       }
     ],
     "csqaq_id": 18120,
-    "start_price": 2.14,
+    "start_price": 2.15,
     "last_price": 2.15,
     "historical_high": 3.49,
     "daily_alert_high": 2.26
@@ -543,28 +419,12 @@
   "FAMAS | Yeti Camo (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.17
-      },
-      {
-        "time": "00:00",
-        "price": 1.32
-      },
-      {
-        "time": "02:00",
-        "price": 1.18
-      },
-      {
-        "time": "04:00",
-        "price": 1.23
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 1.2
       }
     ],
     "csqaq_id": 21900,
-    "start_price": 1.17,
+    "start_price": 1.2,
     "last_price": 1.2,
     "historical_high": 2.49,
     "daily_alert_high": 1.32
@@ -575,28 +435,12 @@
   "USP-S | Tropical Breeze (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.95
-      },
-      {
-        "time": "00:00",
-        "price": 1.8
-      },
-      {
-        "time": "02:00",
-        "price": 2.01
-      },
-      {
-        "time": "04:00",
-        "price": 1.87
-      },
-      {
-        "time": "10:00",
+        "time": "昨日收盘",
         "price": 2.07
       }
     ],
     "csqaq_id": 21512,
-    "start_price": 1.95,
+    "start_price": 2.07,
     "last_price": 2.07,
     "historical_high": 3.23,
     "daily_alert_high": 2.07
@@ -605,31 +449,19 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.17
-      },
-      {
-        "time": "00:00",
-        "price": 1.18
-      },
-      {
-        "time": "04:00",
         "price": 1.2
-      },
-      {
-        "time": "10:00",
-        "price": 1.18
       }
     ],
     "csqaq_id": 16283,
-    "start_price": 1.17,
-    "last_price": 1.18,
+    "start_price": 1.2,
+    "last_price": 1.2,
     "historical_high": 2.89,
     "daily_alert_high": 1.2
   },
   "Souvenir Charm | Austin 2025 Highlight | Techno4K Almost The Hero": {
     "history": [
       {
-        "time": "22:01",
+        "time": "昨日收盘",
         "price": 0.55
       }
     ],
@@ -694,15 +526,11 @@
     "history": [
       {
         "time": "昨日收盘",
-        "price": 0.55
-      },
-      {
-        "time": "04:00",
         "price": 0.52
       }
     ],
     "csqaq_id": 14742,
-    "start_price": 0.55,
+    "start_price": 0.52,
     "last_price": 0.52,
     "historical_high": 0.93,
     "daily_alert_high": 0.58
@@ -710,7 +538,7 @@
   "StatTrak™ Negev | Ultralight (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
+        "time": "昨日收盘",
         "price": 0.55
       }
     ],
@@ -748,16 +576,12 @@
   "StatTrak™ Music Kit | Perfect World, Ay Hey": {
     "history": [
       {
-        "time": "22:01",
-        "price": 28.94
-      },
-      {
-        "time": "00:00",
+        "time": "昨日收盘",
         "price": 29.68
       }
     ],
     "csqaq_id": 20826,
-    "start_price": 28.94,
+    "start_price": 29.68,
     "last_price": 29.68,
     "historical_high": 62.34,
     "daily_alert_high": 29.68
@@ -765,20 +589,12 @@
   "StatTrak™ P90 | Grim (Field-Tested)": {
     "history": [
       {
-        "time": "22:01",
-        "price": 1.86
-      },
-      {
-        "time": "02:00",
-        "price": 1.9
-      },
-      {
-        "time": "04:00",
+        "time": "昨日收盘",
         "price": 1.92
       }
     ],
     "csqaq_id": 3873,
-    "start_price": 1.86,
+    "start_price": 1.92,
     "last_price": 1.92,
     "historical_high": 3.04,
     "daily_alert_high": 1.92
@@ -806,26 +622,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.1
-      },
-      {
-        "time": "00:00",
-        "price": 1.23
-      },
-      {
-        "time": "02:00",
-        "price": 1.25
-      },
-      {
-        "time": "10:00",
-        "price": 1.17
+        "price": 1.24
       }
     ],
     "csqaq_id": 15503,
-    "start_price": 1.1,
-    "last_price": 1.17,
+    "start_price": 1.24,
+    "last_price": 1.24,
     "historical_high": 2.0,
-    "daily_alert_high": 1.25
+    "daily_alert_high": 1.24
   },
   "Tec-9 | Raw Ceramic (Field-Tested)": {
     "history": []
@@ -837,30 +641,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.58
-      },
-      {
-        "time": "00:00",
-        "price": 1.68
-      },
-      {
-        "time": "02:00",
-        "price": 1.66
-      },
-      {
-        "time": "04:00",
-        "price": 1.65
-      },
-      {
-        "time": "10:00",
-        "price": 1.69
+        "price": 1.74
       }
     ],
     "csqaq_id": 25098,
-    "start_price": 1.58,
-    "last_price": 1.69,
+    "start_price": 1.74,
+    "last_price": 1.74,
     "historical_high": 6.5,
-    "daily_alert_high": 1.69
+    "daily_alert_high": 1.74
   },
   "PP-Bizon | Thermal Currents (Field-Tested)": {
     "history": []
@@ -872,30 +660,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.06
-      },
-      {
-        "time": "00:00",
-        "price": 1.08
-      },
-      {
-        "time": "02:00",
-        "price": 1.01
-      },
-      {
-        "time": "04:00",
-        "price": 1.08
-      },
-      {
-        "time": "10:00",
-        "price": 0.93
+        "price": 1.03
       }
     ],
     "csqaq_id": 21609,
-    "start_price": 1.06,
-    "last_price": 0.93,
+    "start_price": 1.03,
+    "last_price": 1.03,
     "historical_high": 1.99,
-    "daily_alert_high": 1.08
+    "daily_alert_high": 1.03
   },
   "M249 | Sleet (Minimal Wear)": {
     "history": []
@@ -907,26 +679,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 6.79
-      },
-      {
-        "time": "02:00",
-        "price": 6.85
-      },
-      {
-        "time": "04:00",
-        "price": 6.87
-      },
-      {
-        "time": "10:00",
-        "price": 6.95
+        "price": 6.94
       }
     ],
     "csqaq_id": 14675,
-    "start_price": 6.79,
-    "last_price": 6.95,
+    "start_price": 6.94,
+    "last_price": 6.94,
     "historical_high": 11.62,
-    "daily_alert_high": 6.95
+    "daily_alert_high": 6.94
   },
   "P90 | Desert Halftone (Field-Tested)": {
     "history": []
@@ -935,30 +695,14 @@
     "history": [
       {
         "time": "22:01",
-        "price": 1.4
-      },
-      {
-        "time": "00:00",
         "price": 1.24
-      },
-      {
-        "time": "02:00",
-        "price": 1.4
-      },
-      {
-        "time": "04:00",
-        "price": 1.41
-      },
-      {
-        "time": "10:00",
-        "price": 1.4
       }
     ],
     "csqaq_id": 21860,
-    "start_price": 1.4,
-    "last_price": 1.4,
+    "start_price": 1.24,
+    "last_price": 1.24,
     "historical_high": 2.26,
-    "daily_alert_high": 1.4
+    "daily_alert_high": 1.24
   },
   "FAMAS | Byproduct (Factory New)": {
     "history": []
@@ -992,23 +736,11 @@
     "history": [
       {
         "time": "22:01",
-        "price": 0.88
-      },
-      {
-        "time": "02:00",
-        "price": 0.95
-      },
-      {
-        "time": "04:00",
-        "price": 0.91
-      },
-      {
-        "time": "10:00",
         "price": 0.96
       }
     ],
     "csqaq_id": 25011,
-    "start_price": 0.88,
+    "start_price": 0.96,
     "last_price": 0.96,
     "historical_high": 1.23,
     "daily_alert_high": 0.96
